@@ -1,2 +1,2 @@
 overrides:
-  'mocha>serialize-javascript': '7.1.2'
+  'mocha>serialize-javascript': '7.1.3'
