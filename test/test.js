@@ -1,4 +1,5 @@
 const assert = require('assert');
+const { describe, it } = require('node:test');
 const { Text2Time } = require('../index');
 const { format } = require('date-fns');
 
